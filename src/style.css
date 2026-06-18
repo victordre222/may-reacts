@@ -1,0 +1,79 @@
+.wb{
+   color: blue;
+   height: 100px;
+   width: 100%;
+   background-color: red;
+   display: flex;
+   margin-bottom: 20px;
+   justify-content: center;
+   align-items: center;
+}
+.logo{
+   display: flex;
+   margin-right:800px ;
+}
+.wbi{
+   display: flex;
+   justify-content: space-between;
+}
+.child{
+   list-style: none;
+   justify-content: space-between;
+   display: flex;
+   gap: 20pxh;
+}
+.web{
+   height: 200px;
+   width: 100%;
+   background-color: green;
+   display: flex;
+}
+.web1{
+   height: 200px;
+   width: 55%;
+   background-color: blueviolet;
+}
+.web2{
+   height: 200px;
+   width: 55 %;
+   background-color: skyblue;
+}.web3{
+   height: 200px;
+   width: 55%;
+   background-color: greenyellow;
+}.web4{
+   height: 200px;
+   width: 55%;
+   background-color:yellow;
+}
+
+.page3{
+   height: 200px;
+   width: 100px;
+   background-color: pink;
+   display: flex;
+   margin-top: 20px;
+
+}
+.page3i{
+   height: 200px;
+   width: 300px;
+   background-color: gray;
+   display: flex;
+   flex-direction: column;
+
+}
+.page3ii{
+   height: 200px;
+   width: 50%;
+   background-color: red;
+   display: flex;
+   flex-direction: column;
+
+}
+ .page3v{
+   height: inherit;
+   width: 300%;
+   background-color: orange;
+
+ }
